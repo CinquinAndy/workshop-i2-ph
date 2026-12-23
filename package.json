@@ -37,6 +37,6 @@
 		"eslint-config-next": "13.5.11",
 		"eslint-config-prettier": "8.10.2",
 		"husky": "9.1.7",
-		"prettier": "3.10.1"
+		"prettier": "3.10.3"
 	}
 }
